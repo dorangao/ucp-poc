@@ -1,0 +1,4 @@
+requests==2.32.3
+google-cloud-aiplatform>=1.38.0
+flask>=2.0.0
+gradio>=4.0.0
